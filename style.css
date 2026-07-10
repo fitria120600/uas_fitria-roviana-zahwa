@@ -215,6 +215,24 @@ section h2{
     font-weight:bold;
 }
 
+.video-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.video-container figure {
+    text-align: center;
+}
+
+.video-container video,
+.video-container iframe {
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+}
+
 /* BUKU TAMU */
 
 form{
